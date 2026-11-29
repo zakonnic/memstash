@@ -3,7 +3,7 @@ module github.com/zakonnic/memstash/l2/goredis_adapter
 go 1.26.0
 
 require (
-	github.com/redis/go-redis/v9 v9.23.0
+	github.com/redis/go-redis/v9 v9.24.0
 	github.com/zakonnic/memstash v0.10.1
 )
 
