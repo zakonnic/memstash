@@ -3,7 +3,7 @@ module github.com/zakonnic/memstash/l2/aerospike_adapter
 go 1.26.0
 
 require (
-	github.com/aerospike/aerospike-client-go/v7 v7.10.2
+	github.com/aerospike/aerospike-client-go/v7 v7.10.3
 	github.com/zakonnic/memstash v0.10.1
 )
 
